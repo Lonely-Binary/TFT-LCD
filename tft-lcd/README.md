@@ -1,5 +1,9 @@
 # TFT-LCD Series (0.96 – 3.5 inch)
 
+> [!WARNING]
+> **Deprecated.** This code is no longer maintained. Use **[LonelyBinaryDisplay](https://github.com/Lonely-Binary/LonelyBinaryDisplay)** and **[LonelyBinaryLVGL](https://github.com/Lonely-Binary/LonelyBinaryLVGL)** instead.
+> Same hardware, same wiring.
+
 Six IPS colour displays for your ESP32 projects, from a tiny 0.96-inch strip to a 3.5-inch
 panel — the classic sizes for dashboards, gauges, menus and games. Every module uses the
 **same 15-pin FPC connector** as every other Lonely Binary display, so they all plug into the

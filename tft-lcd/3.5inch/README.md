@@ -1,5 +1,9 @@
 # 3.5 Inch TFT-LCD Display
 
+> [!WARNING]
+> **Deprecated.** This code is no longer maintained. Use **[LonelyBinaryDisplay](https://github.com/Lonely-Binary/LonelyBinaryDisplay)** and **[LonelyBinaryLVGL](https://github.com/Lonely-Binary/LonelyBinaryLVGL)** instead. For this display use `LB_Display display(LB_TFT_35);`.
+> Same hardware, same wiring.
+
 The biggest screen in the kit — a 3.5-inch IPS color display. This page covers the specs and wiring for this size. For full setup steps, see the [TFT-LCD series README](../README.md). The beginner lessons are written for this size, so it's a great one to start with.
 
 ## Photos

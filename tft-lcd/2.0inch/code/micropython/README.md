@@ -1,5 +1,9 @@
 # MicroPython test — 2.0 inch (ST7789)
 
+> [!WARNING]
+> **Deprecated.** This code is no longer maintained. Use **[LonelyBinaryDisplay](https://github.com/Lonely-Binary/LonelyBinaryDisplay)** and **[LonelyBinaryLVGL](https://github.com/Lonely-Binary/LonelyBinaryLVGL)** instead. For this display use `LBDisplay(TFT_20)` from `lb_panels`.
+> Same hardware, same wiring.
+
 `main.py` in this folder draws the same test picture as the Arduino sketch
 ("LonelyBinary", eight colour bars, screen info). It runs on **stock MicroPython
 firmware** on both an **ESP32-S3** and a **classic ESP32** — the script detects the

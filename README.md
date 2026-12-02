@@ -1,5 +1,32 @@
 # Lonely Binary TFT-LCD Displays
 
+> [!WARNING]
+> **This repository is deprecated and no longer maintained.**
+> Every Lonely Binary display is now supported by two libraries, both installable from the
+> Arduino Library Manager:
+>
+> - **[LonelyBinaryDisplay](https://github.com/Lonely-Binary/LonelyBinaryDisplay)**: one line per screen,
+>   `LB_Display display(LB_TFT_24);`. Arduino and MicroPython.
+> - **[LonelyBinaryLVGL](https://github.com/Lonely-Binary/LonelyBinaryLVGL)**: LVGL on any Lonely Binary display, with no
+>   `lv_conf.h` to copy.
+>
+> Your hardware does not change: same 15-pin FPC, same breakout, same wiring.
+> The code here still works, but it will not get fixes or new panels.
+
+| Your display | Arduino (C++) | MicroPython |
+| ------------ | ------------- | ----------- |
+| 0.96 inch | `LB_TFT_096` | `TFT_096` |
+| 1.8 inch | `LB_TFT_18` | `TFT_18` |
+| 2.0 inch | `LB_TFT_20` | `TFT_20` |
+| 2.4 inch | `LB_TFT_24` | `TFT_24` |
+| 2.8 inch | `LB_TFT_28` | `TFT_28` |
+| 3.5 inch | `LB_TFT_35` | `TFT_35` |
+| 1.14 inch | `LB_NARROW_114` | `NARROW_114` |
+| 1.68 inch | `LB_NARROW_168` | `NARROW_168` |
+| 1.9 inch | `LB_NARROW_19` | `NARROW_19` |
+| 2.25 inch | `LB_NARROW_225` | `NARROW_225` |
+| 2.79 inch | `LB_NARROW_279` | `NARROW_279` |
+
 Beginner-friendly example code for Lonely Binary SPI TFT-LCD displays — eleven sizes in two
 series — for **ESP32-S3** and **classic ESP32**, in **Arduino** and **MicroPython**.
 

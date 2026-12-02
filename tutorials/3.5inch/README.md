@@ -1,5 +1,9 @@
 # 3.5-inch TFT-LCD Display — Beginner Tutorial
 
+> [!WARNING]
+> **Deprecated.** This code is no longer maintained. Use **[LonelyBinaryDisplay](https://github.com/Lonely-Binary/LonelyBinaryDisplay)** and **[LonelyBinaryLVGL](https://github.com/Lonely-Binary/LonelyBinaryLVGL)** instead.
+> Same hardware, same wiring.
+
 Welcome! This tutorial takes you from a blank screen to building real interfaces on the
 3.5-inch TFT-LCD display. No prior graphics experience needed — we explain everything as we go.
 
