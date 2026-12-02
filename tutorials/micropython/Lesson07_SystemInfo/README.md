@@ -1,5 +1,9 @@
 # Lesson 07: System Info Display
 
+> [!WARNING]
+> **Deprecated.** This code is no longer maintained. Use **[LonelyBinaryDisplay](https://github.com/Lonely-Binary/LonelyBinaryDisplay)** and **[LonelyBinaryLVGL](https://github.com/Lonely-Binary/LonelyBinaryLVGL)** instead.
+> Same hardware, same wiring.
+
 ## Course Objectives
 
 Build your first complete screen — and more importantly, stop copy-pasting drawing code:

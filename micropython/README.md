@@ -1,5 +1,9 @@
 # MicroPython examples
 
+> [!WARNING]
+> **Deprecated.** This code is no longer maintained. Use **[LonelyBinaryDisplay](https://github.com/Lonely-Binary/LonelyBinaryDisplay)** and **[LonelyBinaryLVGL](https://github.com/Lonely-Binary/LonelyBinaryLVGL)** instead.
+> Same hardware, same wiring.
+
 Prefer Python over Arduino/C++? Every display size in this kit also has a
 MicroPython test script. Like the Arduino sketches, **the same script runs
 unmodified on both an ESP32-S3 and a classic ESP32** — it detects the chip at

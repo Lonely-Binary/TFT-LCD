@@ -1,5 +1,9 @@
 # Lesson 10: Notification Interface
 
+> [!WARNING]
+> **Deprecated.** This code is no longer maintained. Use **[LonelyBinaryDisplay](https://github.com/Lonely-Binary/LonelyBinaryDisplay)** and **[LonelyBinaryLVGL](https://github.com/Lonely-Binary/LonelyBinaryLVGL)** instead.
+> Same hardware, same wiring.
+
 ## Course Objectives
 
 Build a **notification card** — the kind of pop-up you see on a phone, with an icon, a
