@@ -1,5 +1,9 @@
 # Lesson 08: Menu Interface
 
+> [!WARNING]
+> **Deprecated.** This code is no longer maintained. Use **[LonelyBinaryDisplay](https://github.com/Lonely-Binary/LonelyBinaryDisplay)** and **[LonelyBinaryLVGL](https://github.com/Lonely-Binary/LonelyBinaryLVGL)** instead.
+> Same hardware, same wiring.
+
 ## Course Objectives
 
 Build a **menu** — a list of options with one item highlighted as "selected". You'll learn to

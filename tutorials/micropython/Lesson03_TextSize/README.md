@@ -1,5 +1,9 @@
 # Lesson 03: Text Size
 
+> [!WARNING]
+> **Deprecated.** This code is no longer maintained. Use **[LonelyBinaryDisplay](https://github.com/Lonely-Binary/LonelyBinaryDisplay)** and **[LonelyBinaryLVGL](https://github.com/Lonely-Binary/LonelyBinaryLVGL)** instead.
+> Same hardware, same wiring.
+
 ## Course Objectives
 
 Control how big your text is, and learn the simple math for lining text up and centering

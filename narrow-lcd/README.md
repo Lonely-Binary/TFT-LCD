@@ -1,5 +1,9 @@
 # Narrow LCD Series (1.14 – 2.79 inch)
 
+> [!WARNING]
+> **Deprecated.** This code is no longer maintained. Use **[LonelyBinaryDisplay](https://github.com/Lonely-Binary/LonelyBinaryDisplay)** and **[LonelyBinaryLVGL](https://github.com/Lonely-Binary/LonelyBinaryLVGL)** instead.
+> Same hardware, same wiring.
+
 Five long, narrow IPS colour strips — good for status bars, dashboards, instrument panels
 and anything that suits a wide, short display. Every module uses the **same 15-pin FPC
 connector** as every other Lonely Binary display, so they all plug into the same breakout

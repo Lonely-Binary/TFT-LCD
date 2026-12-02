@@ -1,5 +1,9 @@
 # Lesson 09: Data Monitoring Interface
 
+> [!WARNING]
+> **Deprecated.** This code is no longer maintained. Use **[LonelyBinaryDisplay](https://github.com/Lonely-Binary/LonelyBinaryDisplay)** and **[LonelyBinaryLVGL](https://github.com/Lonely-Binary/LonelyBinaryLVGL)** instead.
+> Same hardware, same wiring.
+
 ## Course Objectives
 
 Build a dashboard out of repeating "cards", and update live values **in place** without

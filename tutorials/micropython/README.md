@@ -1,5 +1,9 @@
 # 3.5-inch TFT-LCD Display — MicroPython Beginner Tutorial
 
+> [!WARNING]
+> **Deprecated.** This code is no longer maintained. Use **[LonelyBinaryDisplay](https://github.com/Lonely-Binary/LonelyBinaryDisplay)** and **[LonelyBinaryLVGL](https://github.com/Lonely-Binary/LonelyBinaryLVGL)** instead.
+> Same hardware, same wiring.
+
 Welcome! This is the **MicroPython version** of the [Arduino tutorial](../3.5inch/README.md):
 the same 11 lessons, the same screens, but written in Python. You go from a blank screen to
 building menus, dashboards, notifications, and a clock face.

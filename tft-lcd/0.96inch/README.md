@@ -1,5 +1,9 @@
 # 0.96 Inch TFT-LCD Display
 
+> [!WARNING]
+> **Deprecated.** This code is no longer maintained. Use **[LonelyBinaryDisplay](https://github.com/Lonely-Binary/LonelyBinaryDisplay)** and **[LonelyBinaryLVGL](https://github.com/Lonely-Binary/LonelyBinaryLVGL)** instead. For this display use `LB_Display display(LB_TFT_096);`.
+> Same hardware, same wiring.
+
 A tiny 0.96-inch color display for your ESP32 projects. This page covers the specs and wiring for this size. For full setup steps, see the [TFT-LCD series README](../README.md).
 
 ## Photos

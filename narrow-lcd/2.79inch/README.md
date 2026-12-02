@@ -1,5 +1,9 @@
 # 2.79 Inch TFT-LCD Display (Narrow TFT LCD Collection)
 
+> [!WARNING]
+> **Deprecated.** This code is no longer maintained. Use **[LonelyBinaryDisplay](https://github.com/Lonely-Binary/LonelyBinaryDisplay)** and **[LonelyBinaryLVGL](https://github.com/Lonely-Binary/LonelyBinaryLVGL)** instead. For this display use `LB_Display display(LB_NARROW_279);`.
+> Same hardware, same wiring.
+
 A 2.79-inch narrow color display for your ESP32 projects — the largest of the strips, same resolution as the 1.68 inch but physically bigger. This page covers the
 specs and wiring for this size. For full setup steps, see the [Narrow LCD series README](../README.md).
 
