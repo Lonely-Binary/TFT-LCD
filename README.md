@@ -1,10 +1,17 @@
 # Lonely Binary TFT-LCD Displays
 
-## Bought a display? Start here
+## Which kit do you have?
 
-**[Open the step-by-step manual on Lonely Binary Learn](https://learn.lonelybinary.com/manuals/lcd)**. It covers the
-0.96 to 3.5 inch displays: wiring, the first picture, and what to do when the
-screen stays blank.
+| TFT Kit | Narrow TFT Kit |
+| :---: | :---: |
+| <img src="docs/images/tft-kit.jpg" width="400" alt="TFT Kit: six displays, 0.96, 1.8, 2.0, 2.4, 2.8 and 3.5 inch, with ribbon cables and pin headers"> | <img src="docs/images/narrow-tft-kit.jpg" width="400" alt="Narrow TFT Kit: five long, narrow displays, 1.14, 1.68, 1.9, 2.25 and 2.79 inch, with ribbon cables"> |
+| 0.96 · 1.8 · 2.0 · 2.4 · 2.8 · 3.5 inch | 1.14 · 1.68 · 1.9 · 2.25 · 2.79 inch |
+| **[Open the TFT Kit manual](https://learn.lonelybinary.com/manuals/lcd)** | **[Open the Narrow TFT Kit guide](narrow-lcd/README.md)** |
+| 1. [SelfTest](https://github.com/Lonely-Binary/LonelyBinaryDisplay/blob/main/examples/01_Start_Here/SelfTest/SelfTest.ino): check the screen works<br>2. [11 lessons](https://github.com/Lonely-Binary/LonelyBinaryDisplay/blob/main/examples/02_Lessons_Both_TFT_Kits/README.md) ([MicroPython](https://github.com/Lonely-Binary/LonelyBinaryDisplay/blob/main/micropython/lessons/README.md)) | 1. [SelfTest](https://github.com/Lonely-Binary/LonelyBinaryDisplay/blob/main/examples/01_Start_Here/SelfTest/SelfTest.ino): check the screen works<br>2. [11 lessons](https://github.com/Lonely-Binary/LonelyBinaryDisplay/blob/main/examples/02_Lessons_Both_TFT_Kits/README.md) ([MicroPython](https://github.com/Lonely-Binary/LonelyBinaryDisplay/blob/main/micropython/lessons/README.md)) |
+
+The lessons are the same for both kits. You change one line to match your display.
+
+**Help for the TFT Kit** (the wiring table is the same for both kits):
 
 | I want to... | Go here |
 | --- | --- |
@@ -13,8 +20,6 @@ screen stays blank.
 | Fix a blank screen | [When nothing appears](https://learn.lonelybinary.com/manuals/lcd/when-nothing-appears) |
 | Fix wrong colours | [When the colours are wrong](https://learn.lonelybinary.com/manuals/lcd/when-the-colours-are-wrong) |
 | Look up my size | [0.96](https://learn.lonelybinary.com/manuals/lcd/the-0-96-inch-board) · [1.8](https://learn.lonelybinary.com/manuals/lcd/the-1-8-inch-board) · [2.0](https://learn.lonelybinary.com/manuals/lcd/the-2-0-inch-board) · [2.4](https://learn.lonelybinary.com/manuals/lcd/the-2-4-inch-board) · [2.8](https://learn.lonelybinary.com/manuals/lcd/the-2-8-inch-board) · [3.5 inch](https://learn.lonelybinary.com/manuals/lcd/the-3-5-inch-board) |
-| Use a narrow display (1.14, 1.68, 1.9, 2.25, 2.79 inch) | [Narrow LCD guide](narrow-lcd/README.md) |
-| Learn to draw, step by step | 11 lessons that run on every size: [Arduino](https://github.com/Lonely-Binary/LonelyBinaryDisplay/blob/main/examples/02_TFT_Narrow_Lessons/README.md) · [MicroPython](https://github.com/Lonely-Binary/LonelyBinaryDisplay/blob/main/micropython/lessons/README.md) |
 
 > [!NOTE]
 > **The lessons and examples here still work**, with the same hardware and wiring. This
@@ -67,7 +72,7 @@ test, and a guide for adapting the lessons to that size.
 ## Learn to code for it
 
 **New: the lessons now run on every size without changes.** Start there:
-[Arduino](https://github.com/Lonely-Binary/LonelyBinaryDisplay/blob/main/examples/02_TFT_Narrow_Lessons/README.md) · [MicroPython](https://github.com/Lonely-Binary/LonelyBinaryDisplay/blob/main/micropython/lessons/README.md). The originals are still here:
+[Arduino](https://github.com/Lonely-Binary/LonelyBinaryDisplay/blob/main/examples/02_Lessons_Both_TFT_Kits/README.md) · [MicroPython](https://github.com/Lonely-Binary/LonelyBinaryDisplay/blob/main/micropython/lessons/README.md). The originals are still here:
 
 - **[tutorials/3.5inch/](tutorials/3.5inch/README.md)** — 11 step-by-step Arduino lessons,
   from Hello World to a clock face. Written for the 3.5 inch; every other size folder has an

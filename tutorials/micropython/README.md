@@ -43,7 +43,8 @@ top of [`micropython/lib/st77xx.py`](../../micropython/lib/st77xx.py).
 - An **ESP32 board** — either an **ESP32-S3** (the default) or a **classic ESP32**
   (such as the Lonely Binary PinPulse). The code works on both.
 - The **3.5-inch TFT-LCD display** module.
-- A few jumper wires (or the included ribbon cable + breakout board).
+- 8 jumper wires. Or, if your ESP32 board has a matching 15-pin display socket, the included
+  ribbon cable.
 - **MicroPython firmware** on the board and the **`st77xx.py` driver** copied to it —
   one-time setup, explained next.
 

@@ -20,8 +20,8 @@ New to these displays? Read this page top to bottom, then follow the step-by-ste
 
 ## Sizes in this series
 
-These are **display-only** modules — no touch. Each connects with the ribbon cable and the
-small breakout board, so you only need 8 wires to get a picture.
+These are **display-only** modules — no touch. You only need 8 wires to get
+a picture.
 
 | Size      | Resolution | Driver chip | Folder |
 | --------- | ---------- | ----------- | ------ |
@@ -52,7 +52,8 @@ Each size folder contains:
   also run on a **classic ESP32**. You do not need to change the code — just pick the right
   board in the Arduino IDE (explained below).
 - One of the display modules above.
-- The included ribbon FPC cable + breakout board (or a few jumper wires).
+- 8 jumper wires. Or, if your ESP32 board has a matching 15-pin display socket, the included
+  ribbon cable.
 
 ## Required software versions
 
@@ -78,7 +79,8 @@ Most compile failures come from a version mismatch, so please install these:
 
 ## How to wire it up
 
-Connect the 8 pins on the breakout to your ESP32. **Which GPIO numbers to use depends on
+Connect the 8 pins to your ESP32. **Go by the name printed beside each hole, do not count
+holes:** the order is not the same on every display. **Which GPIO numbers to use depends on
 your board** — use the column that matches the board you have:
 
 | Display pin | ESP32-S3 (default) | Classic ESP32 | What it does                   |
