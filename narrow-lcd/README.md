@@ -1,6 +1,8 @@
 # Narrow LCD Series (1.14 – 2.79 inch)
 
 > [!NOTE]
+> **[Step-by-step manual for the Narrow TFT Kit](https://learn.lonelybinary.com/manuals/narrow-lcd)**
+>
 > **The code here still works**, but it no longer gets updates. For a new project, use **[LonelyBinaryDisplay](https://github.com/Lonely-Binary/LonelyBinaryDisplay)** and **[LonelyBinaryLVGL](https://github.com/Lonely-Binary/LonelyBinaryLVGL)**.
 > Same hardware, same wiring.
 
@@ -93,7 +95,7 @@ Most compile failures come from a version mismatch, so please install these:
 
 Connect the 8 pins to your ESP32. **Go by the name printed beside each hole, do not count
 holes:** the order is not the same on every display. The 1.9 inch has no BL
-hole: connect the other 7 and skip BL. **Which GPIO numbers to use depends on
+hole: connect the other 7 and skip BL. Its backlight is always on. **Which GPIO numbers to use depends on
 your board** — use the column that matches the board you have:
 
 | Display pin       | ESP32-S3 (default) | Classic ESP32 | What it does                   |

@@ -1,6 +1,8 @@
 # MicroPython test — 1.68 inch (NV3007)
 
 > [!NOTE]
+> **[Step-by-step manual for this size](https://learn.lonelybinary.com/manuals/narrow-lcd/the-1-68-inch-strip)**
+>
 > **The code here still works**, but it no longer gets updates. For a new project, use **[LonelyBinaryDisplay](https://github.com/Lonely-Binary/LonelyBinaryDisplay)** and **[LonelyBinaryLVGL](https://github.com/Lonely-Binary/LonelyBinaryLVGL)**. For this display use `LBDisplay(NARROW_168)` from `lb_panels`.
 > Same hardware, same wiring.
 

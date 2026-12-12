@@ -1,6 +1,8 @@
 # 1.9 Inch TFT-LCD Display (Narrow TFT LCD Collection)
 
 > [!NOTE]
+> **[Step-by-step manual for this size](https://learn.lonelybinary.com/manuals/narrow-lcd/the-1-9-inch-strip)**
+>
 > **The code here still works**, but it no longer gets updates. For a new project, use **[LonelyBinaryDisplay](https://github.com/Lonely-Binary/LonelyBinaryDisplay)** and **[LonelyBinaryLVGL](https://github.com/Lonely-Binary/LonelyBinaryLVGL)**. For this display use `LB_Display display(LB_NARROW_19);`.
 > Same hardware, same wiring.
 
@@ -31,7 +33,7 @@ the offset note below, because the offsets that apply change with the rotation.
 ## How to wire it up
 
 These are the wires between the display and your board. The 1.9 inch has 7 holes and no BL:
-connect the other 7 and skip the backlight row. Go by the name printed beside each hole. **Which GPIO numbers to use depends on
+connect the other 7 and skip the backlight row. The backlight is always on. Go by the name printed beside each hole. **Which GPIO numbers to use depends on
 your board** — pick the column that matches the board you have.
 
 | Display pin | ESP32-S3 (default) | Classic ESP32 | What it does |

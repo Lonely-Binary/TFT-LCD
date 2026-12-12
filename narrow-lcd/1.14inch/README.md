@@ -1,6 +1,8 @@
 # 1.14 Inch TFT-LCD Display (Narrow TFT LCD Collection)
 
 > [!NOTE]
+> **[Step-by-step manual for this size](https://learn.lonelybinary.com/manuals/narrow-lcd/the-1-14-inch-strip)**
+>
 > **The code here still works**, but it no longer gets updates. For a new project, use **[LonelyBinaryDisplay](https://github.com/Lonely-Binary/LonelyBinaryDisplay)** and **[LonelyBinaryLVGL](https://github.com/Lonely-Binary/LonelyBinaryLVGL)**. For this display use `LB_Display display(LB_NARROW_114);`.
 > Same hardware, same wiring.
 
