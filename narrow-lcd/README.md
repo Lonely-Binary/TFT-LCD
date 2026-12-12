@@ -19,7 +19,7 @@ the step-by-step lessons in [tutorials/3.5inch/](../tutorials/3.5inch/README.md)
 
 ## Sizes in this series
 
-These are **display-only** modules — no touch. You only need 8 wires to get
+These are **display-only** modules — no touch. You only need 8 wires (7 on the 1.9 inch) to get
 a picture.
 
 | Size      | Resolution | In the examples (landscape) | Driver chip | SPI clock | Folder |
@@ -92,7 +92,8 @@ Most compile failures come from a version mismatch, so please install these:
 ## How to wire it up
 
 Connect the 8 pins to your ESP32. **Go by the name printed beside each hole, do not count
-holes:** the order is not the same on every display. **Which GPIO numbers to use depends on
+holes:** the order is not the same on every display. The 1.9 inch has no BL
+hole: connect the other 7 and skip BL. **Which GPIO numbers to use depends on
 your board** — use the column that matches the board you have:
 
 | Display pin       | ESP32-S3 (default) | Classic ESP32 | What it does                   |
