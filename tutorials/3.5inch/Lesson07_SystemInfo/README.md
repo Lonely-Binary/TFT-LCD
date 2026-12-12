@@ -1,8 +1,10 @@
 # Lesson 07: System Info Display
 
-> [!WARNING]
-> **Deprecated.** This code is no longer maintained. Use **[LonelyBinaryDisplay](https://github.com/Lonely-Binary/LonelyBinaryDisplay)** and **[LonelyBinaryLVGL](https://github.com/Lonely-Binary/LonelyBinaryLVGL)** instead.
+> [!NOTE]
+> **The code here still works**, but it no longer gets updates. For a new project, use **[LonelyBinaryDisplay](https://github.com/Lonely-Binary/LonelyBinaryDisplay)** and **[LonelyBinaryLVGL](https://github.com/Lonely-Binary/LonelyBinaryLVGL)**.
 > Same hardware, same wiring.
+>
+> **[Step-by-step manual for the 0.96 to 3.5 inch displays](https://learn.lonelybinary.com/manuals/lcd)** on Lonely Binary Learn.
 
 ## Course Objectives
 

@@ -1,17 +1,32 @@
 # Lonely Binary TFT-LCD Displays
 
-> [!WARNING]
-> **This repository is deprecated and no longer maintained.**
-> Every Lonely Binary display is now supported by two libraries, both installable from the
-> Arduino Library Manager:
+## Bought a display? Start here
+
+**[Open the step-by-step manual on Lonely Binary Learn](https://learn.lonelybinary.com/manuals/lcd)**. It covers the
+0.96 to 3.5 inch displays: wiring, the first picture, and what to do when the
+screen stays blank.
+
+| I want to... | Go here |
+| --- | --- |
+| Wire the screen to my board | [Wiring for your board](https://learn.lonelybinary.com/manuals/lcd/wiring-for-your-board) |
+| See the first picture | [First light](https://learn.lonelybinary.com/manuals/lcd/first-light) |
+| Fix a blank screen | [When nothing appears](https://learn.lonelybinary.com/manuals/lcd/when-nothing-appears) |
+| Fix wrong colours | [When the colours are wrong](https://learn.lonelybinary.com/manuals/lcd/when-the-colours-are-wrong) |
+| Look up my size | [0.96](https://learn.lonelybinary.com/manuals/lcd/the-0-96-inch-board) · [1.8](https://learn.lonelybinary.com/manuals/lcd/the-1-8-inch-board) · [2.0](https://learn.lonelybinary.com/manuals/lcd/the-2-0-inch-board) · [2.4](https://learn.lonelybinary.com/manuals/lcd/the-2-4-inch-board) · [2.8](https://learn.lonelybinary.com/manuals/lcd/the-2-8-inch-board) · [3.5 inch](https://learn.lonelybinary.com/manuals/lcd/the-3-5-inch-board) |
+| Use a narrow display (1.14, 1.68, 1.9, 2.25, 2.79 inch) | [Narrow LCD guide](narrow-lcd/README.md) |
+| Learn to draw, step by step | 11 lessons that run on every size: [Arduino](https://github.com/Lonely-Binary/LonelyBinaryDisplay/blob/main/examples/02_TFT_Narrow_Lessons/README.md) · [MicroPython](https://github.com/Lonely-Binary/LonelyBinaryDisplay/blob/main/micropython/lessons/README.md) |
+
+> [!NOTE]
+> **The lessons and examples here still work**, with the same hardware and wiring. This
+> repository no longer gets fixes or new panels. For a new project, use our newer
+> libraries, both in the Arduino Library Manager:
 >
 > - **[LonelyBinaryDisplay](https://github.com/Lonely-Binary/LonelyBinaryDisplay)**: one line per screen,
 >   `LB_Display display(LB_TFT_24);`. Arduino and MicroPython.
 > - **[LonelyBinaryLVGL](https://github.com/Lonely-Binary/LonelyBinaryLVGL)**: LVGL on any Lonely Binary display, with no
 >   `lv_conf.h` to copy.
->
-> Your hardware does not change: same 15-pin FPC, same breakout, same wiring.
-> The code here still works, but it will not get fixes or new panels.
+
+Your display's name in the new library:
 
 | Your display | Arduino (C++) | MicroPython |
 | ------------ | ------------- | ----------- |
@@ -50,6 +65,9 @@ size has its own folder with a specs/wiring page, a ready-to-upload test sketch,
 test, and a guide for adapting the lessons to that size.
 
 ## Learn to code for it
+
+**New: the lessons now run on every size without changes.** Start there:
+[Arduino](https://github.com/Lonely-Binary/LonelyBinaryDisplay/blob/main/examples/02_TFT_Narrow_Lessons/README.md) · [MicroPython](https://github.com/Lonely-Binary/LonelyBinaryDisplay/blob/main/micropython/lessons/README.md). The originals are still here:
 
 - **[tutorials/3.5inch/](tutorials/3.5inch/README.md)** — 11 step-by-step Arduino lessons,
   from Hello World to a clock face. Written for the 3.5 inch; every other size folder has an

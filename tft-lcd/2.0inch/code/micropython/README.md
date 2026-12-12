@@ -1,8 +1,10 @@
 # MicroPython test — 2.0 inch (ST7789)
 
-> [!WARNING]
-> **Deprecated.** This code is no longer maintained. Use **[LonelyBinaryDisplay](https://github.com/Lonely-Binary/LonelyBinaryDisplay)** and **[LonelyBinaryLVGL](https://github.com/Lonely-Binary/LonelyBinaryLVGL)** instead. For this display use `LBDisplay(TFT_20)` from `lb_panels`.
+> [!NOTE]
+> **The code here still works**, but it no longer gets updates. For a new project, use **[LonelyBinaryDisplay](https://github.com/Lonely-Binary/LonelyBinaryDisplay)** and **[LonelyBinaryLVGL](https://github.com/Lonely-Binary/LonelyBinaryLVGL)**. For this display use `LBDisplay(TFT_20)` from `lb_panels`.
 > Same hardware, same wiring.
+>
+> **[Step-by-step manual for this size](https://learn.lonelybinary.com/manuals/lcd/the-2-0-inch-board)** on Lonely Binary Learn.
 
 `main.py` in this folder draws the same test picture as the Arduino sketch
 ("LonelyBinary", eight colour bars, screen info). It runs on **stock MicroPython

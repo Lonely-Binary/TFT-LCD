@@ -1,7 +1,7 @@
 # 1.68 Inch TFT-LCD Display (Narrow TFT LCD Collection)
 
-> [!WARNING]
-> **Deprecated.** This code is no longer maintained. Use **[LonelyBinaryDisplay](https://github.com/Lonely-Binary/LonelyBinaryDisplay)** and **[LonelyBinaryLVGL](https://github.com/Lonely-Binary/LonelyBinaryLVGL)** instead. For this display use `LB_Display display(LB_NARROW_168);`.
+> [!NOTE]
+> **The code here still works**, but it no longer gets updates. For a new project, use **[LonelyBinaryDisplay](https://github.com/Lonely-Binary/LonelyBinaryDisplay)** and **[LonelyBinaryLVGL](https://github.com/Lonely-Binary/LonelyBinaryLVGL)**. For this display use `LB_Display display(LB_NARROW_168);`.
 > Same hardware, same wiring.
 
 A 1.68-inch narrow color display for your ESP32 projects — a long, narrow strip - the same panel as the 2.79 inch at a finer pixel pitch. This page covers the
