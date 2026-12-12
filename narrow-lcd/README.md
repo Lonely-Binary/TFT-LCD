@@ -19,8 +19,8 @@ the step-by-step lessons in [tutorials/3.5inch/](../tutorials/3.5inch/README.md)
 
 ## Sizes in this series
 
-These are **display-only** modules — no touch. Each connects with the ribbon cable and the
-small breakout board, so you only need 8 wires to get a picture.
+These are **display-only** modules — no touch. You only need 8 wires (7 on the 1.9 inch) to get
+a picture.
 
 | Size      | Resolution | In the examples (landscape) | Driver chip | SPI clock | Folder |
 | --------- | ---------- | --------------------------- | ----------- | --------- | ------ |
@@ -64,7 +64,8 @@ All three are already handled in the example code — but they matter if you wri
   also run on a **classic ESP32**. You do not need to change the code — just pick the right
   board in the Arduino IDE (explained below).
 - One of the display modules above.
-- The included ribbon FPC cable + breakout board (or a few jumper wires).
+- 8 jumper wires. Or, if your ESP32 board has a matching 15-pin display socket, the included
+  ribbon cable.
 
 ## Required software versions
 
@@ -90,19 +91,21 @@ Most compile failures come from a version mismatch, so please install these:
 
 ## How to wire it up
 
-Connect the 8 pins on the breakout to your ESP32. **Which GPIO numbers to use depends on
+Connect the 8 pins to your ESP32. **Go by the name printed beside each hole, do not count
+holes:** the order is not the same on every display. The 1.9 inch has no BL
+hole: connect the other 7 and skip BL. **Which GPIO numbers to use depends on
 your board** — use the column that matches the board you have:
 
 | Display pin       | ESP32-S3 (default) | Classic ESP32 | What it does                   |
 | ----------------- | ------------------ | ------------- | ------------------------------ |
-| VDD (pin 7)       | 3.3V               | 3.3V          | Power (use 3.3V, **never 5V**) |
-| GND (pin 2)       | GND                | GND           | Ground                         |
-| CS (pin 8)        | GPIO 10            | GPIO 15       | Chip select                    |
-| RESET (pin 3)     | GPIO 42            | GPIO 4        | Reset                          |
-| DC/RS/A0 (pin 4)  | GPIO 2             | GPIO 2        | Data/command select            |
-| SDA/MOSI (pin 5)  | GPIO 11            | GPIO 23       | SPI data                       |
-| SCL/SCLK (pin 6)  | GPIO 12            | GPIO 18       | SPI clock                      |
-| LEDA/BLK (pin 1)  | GPIO 41            | GPIO 32       | Backlight (**LOW = on**)       |
+| VDD               | 3.3V               | 3.3V          | Power (use 3.3V, **never 5V**) |
+| GND               | GND                | GND           | Ground                         |
+| CS                | GPIO 10            | GPIO 15       | Chip select                    |
+| RESET             | GPIO 42            | GPIO 4        | Reset                          |
+| DC/RS/A0          | GPIO 2             | GPIO 2        | Data/command select            |
+| SDA/MOSI          | GPIO 11            | GPIO 23       | SPI data                       |
+| SCL/SCLK          | GPIO 12            | GPIO 18       | SPI clock                      |
+| LEDA/BLK          | GPIO 41            | GPIO 32       | Backlight (**LOW = on**)       |
 
 **You don't edit the code for this.** Each sketch already contains both pin sets and picks
 the right one automatically based on the board you select in the Arduino IDE. If you ever

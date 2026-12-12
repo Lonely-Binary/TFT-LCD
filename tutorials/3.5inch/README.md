@@ -4,7 +4,7 @@
 > **The code here still works**, but it no longer gets updates. For a new project, use **[LonelyBinaryDisplay](https://github.com/Lonely-Binary/LonelyBinaryDisplay)** and **[LonelyBinaryLVGL](https://github.com/Lonely-Binary/LonelyBinaryLVGL)**.
 > Same hardware, same wiring.
 >
-> **[Newer version of these lessons, for every screen size](https://github.com/Lonely-Binary/LonelyBinaryDisplay/blob/main/examples/02_TFT_Narrow_Lessons/README.md)**
+> **[Newer version of these lessons, for every screen size](https://github.com/Lonely-Binary/LonelyBinaryDisplay/blob/main/examples/02_Lessons_Both_TFT_Kits/README.md)**
 >
 > **[Step-by-step manual for the 0.96 to 3.5 inch displays](https://learn.lonelybinary.com/manuals/lcd)** on Lonely Binary Learn.
 
@@ -41,7 +41,8 @@ that explains what the code does.
 - An **ESP32 board** — either an **ESP32-S3** (the default) or a **classic ESP32**
   (such as the Lonely Binary PinPulse). The code works on both.
 - The **3.5-inch TFT-LCD display** module.
-- A few jumper wires (or the included ribbon cable + breakout board).
+- 8 jumper wires. Or, if your ESP32 board has a matching 15-pin display socket, the included
+  ribbon cable.
 
 ## How to wire it up
 
