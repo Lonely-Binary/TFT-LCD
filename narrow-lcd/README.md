@@ -1,7 +1,7 @@
 # Narrow LCD Series (1.14 – 2.79 inch)
 
-> [!WARNING]
-> **Deprecated.** This code is no longer maintained. Use **[LonelyBinaryDisplay](https://github.com/Lonely-Binary/LonelyBinaryDisplay)** and **[LonelyBinaryLVGL](https://github.com/Lonely-Binary/LonelyBinaryLVGL)** instead.
+> [!NOTE]
+> **The code here still works**, but it no longer gets updates. For a new project, use **[LonelyBinaryDisplay](https://github.com/Lonely-Binary/LonelyBinaryDisplay)** and **[LonelyBinaryLVGL](https://github.com/Lonely-Binary/LonelyBinaryLVGL)**.
 > Same hardware, same wiring.
 
 Five long, narrow IPS colour strips — good for status bars, dashboards, instrument panels
