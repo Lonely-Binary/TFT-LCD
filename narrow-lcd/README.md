@@ -1,7 +1,7 @@
 # Narrow LCD Series (1.14 – 2.79 inch)
 
 > [!NOTE]
-> **[Step-by-step manual for the Narrow TFT Kit](https://learn.lonelybinary.com/manuals/narrow-lcd)**
+> **[Step-by-step manual for the Narrow TFT Kit](https://learn.lonelybinary.com/manuals/narrow-lcd)** · [all five displays: pinouts, 3D models and drawings](https://learn.lonelybinary.com/p/narrowkit)
 >
 > **The code here still works**, but it no longer gets updates. For a new project, use **[LonelyBinaryDisplay](https://github.com/Lonely-Binary/LonelyBinaryDisplay)** and **[LonelyBinaryLVGL](https://github.com/Lonely-Binary/LonelyBinaryLVGL)**.
 > Same hardware, same wiring.

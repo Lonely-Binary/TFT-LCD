@@ -1,7 +1,7 @@
 # 1.9 Inch TFT-LCD Display (Narrow TFT LCD Collection)
 
 > [!NOTE]
-> **[Step-by-step manual for this size](https://learn.lonelybinary.com/manuals/narrow-lcd/the-1-9-inch-strip)**
+> **[Step-by-step manual for this size](https://learn.lonelybinary.com/manuals/narrow-lcd/the-1-9-inch-strip)** · [pinout, 3D model and drawing](https://learn.lonelybinary.com/p/lcd190)
 >
 > **The code here still works**, but it no longer gets updates. For a new project, use **[LonelyBinaryDisplay](https://github.com/Lonely-Binary/LonelyBinaryDisplay)** and **[LonelyBinaryLVGL](https://github.com/Lonely-Binary/LonelyBinaryLVGL)**. For this display use `LB_Display display(LB_NARROW_19);`.
 > Same hardware, same wiring.
