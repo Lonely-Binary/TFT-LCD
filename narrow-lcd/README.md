@@ -95,7 +95,8 @@ Most compile failures come from a version mismatch, so please install these:
 
 Connect the 8 pins to your ESP32. **Go by the name printed beside each hole, do not count
 holes:** the order is not the same on every display. The 1.9 inch has no BL
-hole: connect the other 7 and skip BL. Its backlight is always on. **Which GPIO numbers to use depends on
+hole: connect the other 7 and skip BL. With jumper wires its backlight is always on. The 15-pin ribbon cable
+does carry BL, so use the cable if you want to dim this size. **Which GPIO numbers to use depends on
 your board** — use the column that matches the board you have:
 
 | Display pin       | ESP32-S3 (default) | Classic ESP32 | What it does                   |
