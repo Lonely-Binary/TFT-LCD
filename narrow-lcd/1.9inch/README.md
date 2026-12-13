@@ -33,7 +33,8 @@ the offset note below, because the offsets that apply change with the rotation.
 ## How to wire it up
 
 These are the wires between the display and your board. The 1.9 inch has 7 holes and no BL:
-connect the other 7 and skip the backlight row. The backlight is always on. Go by the name printed beside each hole. **Which GPIO numbers to use depends on
+connect those 7 and skip the backlight row. With jumper wires its backlight is always on. The 15-pin ribbon cable
+does carry BL, so use the cable if you want to dim this size. Go by the name printed beside each hole. **Which GPIO numbers to use depends on
 your board** — pick the column that matches the board you have.
 
 | Display pin | ESP32-S3 (default) | Classic ESP32 | What it does |
@@ -45,7 +46,7 @@ your board** — pick the column that matches the board you have.
 | DC | GPIO 2 | GPIO 2 | Data/command select |
 | MOSI / SDA | GPIO 11 | GPIO 23 | SPI data |
 | SCLK / SCL | GPIO 12 | GPIO 18 | SPI clock |
-| BLK / LEDA | GPIO 41 | GPIO 32 | Backlight (no hole on this display: skip it) |
+| BLK / LEDA | GPIO 41 | GPIO 32 | Backlight (no hole on this display; on the ribbon cable only) |
 
 Every screen in this collection uses the same 15-pin FPC connector, so they all plug into the
 same breakout board — you can swap sizes without rewiring anything. The only thing that changes
