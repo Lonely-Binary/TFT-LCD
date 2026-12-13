@@ -6,7 +6,7 @@
 | :---: | :---: |
 | <img src="docs/images/tft-kit.jpg" width="400" alt="TFT Kit: six displays, 0.96, 1.8, 2.0, 2.4, 2.8 and 3.5 inch, with ribbon cables and pin headers"> | <img src="docs/images/narrow-tft-kit.jpg" width="400" alt="Narrow TFT Kit: five long, narrow displays, 1.14, 1.68, 1.9, 2.25 and 2.79 inch, with ribbon cables"> |
 | 0.96 · 1.8 · 2.0 · 2.4 · 2.8 · 3.5 inch | 1.14 · 1.68 · 1.9 · 2.25 · 2.79 inch |
-| **[Open the TFT Kit manual](https://learn.lonelybinary.com/manuals/lcd)** | **[Open the Narrow TFT Kit guide](narrow-lcd/README.md)** |
+| **[Open the TFT Kit manual](https://learn.lonelybinary.com/manuals/lcd)** | **[Open the Narrow TFT Kit manual](https://learn.lonelybinary.com/manuals/narrow-lcd)** |
 | 1. [SelfTest](https://github.com/Lonely-Binary/LonelyBinaryDisplay/blob/main/examples/01_Start_Here/SelfTest/SelfTest.ino): check the screen works<br>2. [11 lessons](https://github.com/Lonely-Binary/LonelyBinaryDisplay/blob/main/examples/02_Lessons_Both_TFT_Kits/README.md) ([MicroPython](https://github.com/Lonely-Binary/LonelyBinaryDisplay/blob/main/micropython/lessons/README.md)) | 1. [SelfTest](https://github.com/Lonely-Binary/LonelyBinaryDisplay/blob/main/examples/01_Start_Here/SelfTest/SelfTest.ino): check the screen works<br>2. [11 lessons](https://github.com/Lonely-Binary/LonelyBinaryDisplay/blob/main/examples/02_Lessons_Both_TFT_Kits/README.md) ([MicroPython](https://github.com/Lonely-Binary/LonelyBinaryDisplay/blob/main/micropython/lessons/README.md)) |
 
 The lessons are the same for both kits. You change one line to match your display.
